@@ -1,0 +1,22 @@
+name: Assistente Local - LM Studio
+version: 1.0.0
+schema: v1
+
+models:    
+  - name: Qwen3.5-9B (Chat)
+    provider: lmstudio
+    model: qwen/qwen3.5-9b   # ← TROQUE pelo ID exato do curl
+    apiBase: http://localhost:1234/v1   # opcional (é o padrão)
+
+tabAutocompleteModel:
+  name: Qwen3.5-9B (Autocomplete)
+  provider: lmstudio
+  model: qwen/qwen3.5-9b   # ← mesmo ID do modelo acima
+
+# Opcional: desativa telemetria (recomendado para privacidade)
+allowAnonymousTelemetry: false
+
+# Embeddings (opcional - usa o mesmo modelo para RAG/context)
+embeddingsProvider:
+  provider: lmstudio
+  model: qwen/qwen3.5-9b   # ← mesmo ID

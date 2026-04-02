@@ -1,0 +1,31 @@
+# Java build output
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.p4
+maven-env
+target/**/*.class
+target/**/spring-*.jar
+
+# Windows
+.DS_Store
+*~
+
+# H2 Console
+.h2.db
+
+# Logs
+*.log
+logs/
